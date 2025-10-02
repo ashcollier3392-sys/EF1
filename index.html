@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embedded Finance Q4 2025 Roadmap</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Apply Inter font */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            padding: 2rem;
+        }
+        .slide-container {
+            max-width: 1200px;
+            margin: auto;
+            background-color: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            padding: 2.5rem;
+        }
+        .phase-card {
+            background-color: #ebf5ff; /* Light Blue Background */
+            border-left: 6px solid #1e40af; /* Dark Blue Accent */
+            transition: transform 0.2s;
+        }
+        .phase-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(30, 64, 174, 0.15);
+        }
+        .current-focus {
+            background-color: #fffbeb; /* Light Yellow for Current Focus */
+            border-left: 6px solid #d97706; /* Amber Accent */
+        }
+        .timeline-header {
+            background-color: #3b82f6; /* Blue 500 */
+            color: white;
+        }
+        .status-badge {
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.25rem 0.6rem;
+            border-radius: 9999px;
+        }
+        .in-progress {
+            background-color: #fcd34d; /* Amber 300 */
+            color: #92400e; /* Brown text */
+        }
+        .to-do {
+            background-color: #d1d5db; /* Gray 300 */
+            color: #4b5563; /* Gray text */
+        }
+        .risk-card {
+            border: 1px solid #fca5a5; /* Red 300 */
+            background-color: #fee2e2; /* Red 100 */
+            color: #991b1b; /* Red 800 */
+        }
+        .milestone-date {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #059669; /* Emerald 600 */
+        }
+        .today-line {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            height: 100%;
+            width: 3px;
+            background-color: #ef4444; /* Red 500 */
+            border-radius: 9999px;
+            z-index: 10;
+        }
+        .today-text {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%) translateY(-100%);
+            background-color: #ef4444;
+            color: white;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slide-container">
+        <!-- Main Title -->
+        <header class="mb-8 border-b-2 pb-4">
+            <h1 class="text-4xl font-extrabold text-gray-800">Embedded Finance - Q4 2025 RFP Roadmap</h1>
+            <p class="text-xl text-gray-500 mt-2">Plan on a Page (October - January)</p>
+        </header>
+
+        <!-- Detailed October Focus -->
+        <section class="current-focus p-6 mb-8 rounded-xl shadow-lg border-4 border-amber-500">
+            <h2 class="text-2xl font-bold text-gray-800 mb-3 flex items-center">
+                <svg class="w-6 h-6 mr-2 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                Current Focus: Detailed Requirements - October (Phase 1)
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-6 gap-4 text-center">
+                
+                <div class="p-3 bg-white rounded-lg border-2 border-gray-200 col-span-1">
+                    <p class="text-sm font-semibold text-red-600">Due 10th Oct</p>
+                    <p class="text-md font-medium text-gray-900">Warm Up Calls (EF-28)</p>
+                </div>
+                <div class="p-3 bg-white rounded-lg border-2 border-gray-200 col-span-2">
+                    <p class="text-sm font-semibold text-red-600">13th - 17th Oct</p>
+                    <p class="text-md font-medium text-gray-900">Finalise & Complete Requirements</p>
+                </div>
+                <div class="p-3 bg-white rounded-lg border-2 border-gray-200 col-span-1">
+                    <p class="text-sm font-semibold text-red-600">Due 20th Oct</p>
+                    <p class="text-md font-medium text-gray-900">Send for Internal Review</p>
+                </div>
+                 <div class="p-3 bg-white rounded-lg border-2 border-gray-200 col-span-1">
+                    <p class="text-sm font-semibold text-red-600">Due 23rd Oct</p>
+                    <p class="text-md font-medium text-gray-900">Receive Feedback</p>
+                </div>
+                <div class="p-3 bg-white rounded-lg border-2 border-gray-200 col-span-1">
+                    <p class="text-sm font-semibold text-red-600">Due 28th Oct</p>
+                    <p class="text-md font-medium text-gray-900">Final Version Sent for Formal Approval</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-bold text-gray-700 mb-4">Project Phases & Timeline</h2>
+            
+            <!-- Timeline Headers (October, November, December) -->
+            <div class="grid grid-cols-10 gap-4 text-center timeline-header p-3 rounded-t-lg font-semibold text-lg">
+                <div class="col-span-3 text-left">Phase</div>
+                <div class="col-span-1">Duration</div>
+                <div class="col-span-2">October</div>
+                <div class="col-span-2">November</div>
+                <div class="col-span-2">December</div>
+            </div>
+
+            <!-- Phase 1: Detailed Requirements -->
+            <div class="grid grid-cols-10 gap-4 p-3 mt-1 phase-card current-focus rounded-lg shadow-md">
+                <div class="col-span-3 font-semibold text-gray-900">1. Detailed Requirements</div>
+                <div class="col-span-1 text-center text-sm pt-1">4 wks</div>
+                <div class="col-span-2 text-center bg-amber-200/50 p-1 rounded-md border-2 border-amber-500">
+                    <span class="text-sm font-bold">ACTIVE</span><br>
+                    <span class="text-xs">Ends 31st Oct</span>
+                </div>
+                <div class="col-span-2"></div>
+                <div class="col-span-2"></div>
+                <div class="col-span-10 text-sm text-gray-600 border-t pt-2 mt-2">
+                    <span class="status-badge in-progress">IN PROGRESS</span> Focus on formal approval and delivery (see October Focus section above).
+                </div>
+            </div>
+
+            <!-- Phase 2: Suppliers Review Requirements -->
+            <div class="grid grid-cols-10 gap-4 p-3 mt-3 phase-card rounded-lg shadow-md">
+                <div class="col-span-3 font-semibold text-gray-900">2. Suppliers Review Requirements</div>
+                <div class="col-span-1 text-center text-sm pt-1">4 wks</div>
+                <div class="col-span-2 text-center text-xs pt-1">Starts 4th Nov</div>
+                <div class="col-span-2 text-center bg-gray-200/50 p-1 rounded-md border-2 border-gray-400">
+                    <span class="text-sm font-bold">Review Period</span><br>
+                    <span class="text-xs">Ends 28th Nov</span>
+                </div>
+                <div class="col-span-2"></div>
+                <div class="col-span-10 text-sm text-gray-600 border-t pt-2 mt-2">
+                    <span class="status-badge to-do">TO DO</span> Review Supplier feedback and questions and decide scoring criteria.
+                </div>
+            </div>
+            
+            <!-- Phase 3: Internal Review of RFP responses -->
+            <div class="grid grid-cols-10 gap-4 p-3 mt-3 phase-card rounded-lg shadow-md">
+                <div class="col-span-3 font-semibold text-gray-900">3. Internal Review of RFP responses</div>
+                <div class="col-span-1 text-center text-sm pt-1">1 wk</div>
+                <div class="col-span-2"></div>
+                <div class="col-span-2"></div>
+                <div class="col-span-2 text-center bg-gray-200/50 p-1 rounded-md border-2 border-gray-400">
+                    <span class="text-sm font-bold">Initial Vetting</span><br>
+                    <span class="text-xs">1st - 5th Dec</span>
+                </div>
+                <div class="col-span-10 text-sm text-gray-600 border-t pt-2 mt-2">
+                    <span class="status-badge to-do">TO DO</span> Review RFP Submissions and prepare for Supplier Presentations.
+                </div>
+            </div>
+
+            <!-- Phase 4: Supplier Presentations -->
+            <div class="grid grid-cols-10 gap-4 p-3 mt-3 phase-card rounded-lg shadow-md">
+                <div class="col-span-3 font-semibold text-gray-900">4. Supplier Presentations</div>
+                <div class="col-span-1 text-center text-sm pt-1">2 wks</div>
+                <div class="col-span-2"></div>
+                <div class="col-span-2"></div>
+                <div class="col-span-2 text-center bg-gray-200/50 p-1 rounded-md border-2 border-gray-400">
+                    <span class="text-sm font-bold">Execution</span><br>
+                    <span class="text-xs">8th - 19th Dec</span>
+                </div>
+                <div class="col-span-10 text-sm text-gray-600 border-t pt-2 mt-2">
+                    <span class="status-badge to-do">TO DO</span> Host presentations and compile feedback.
+                </div>
+            </div>
+
+            <!-- Phase 5: Supplier Scoring and Selection (Q1 2026) -->
+            <div class="grid grid-cols-10 gap-4 p-3 mt-3 phase-card rounded-lg shadow-md bg-green-500/10">
+                <div class="col-span-3 font-semibold text-green-800">5. Supplier Scoring and Selection (Q1)</div>
+                <div class="col-span-1 text-center text-sm pt-1">N/A</div>
+                <div class="col-span-6 text-right">
+                    <span class="status-badge bg-green-600 text-white">FINAL DECISION</span>
+                </div>
+                <div class="col-span-10 text-sm text-gray-600 border-t pt-2 mt-2">
+                    <span class="status-badge to-do">TO DO</span> Review scoring and shortlist for Final Decision (Target: 10th Jan 2026).
+                </div>
+            </div>
+        </section>
+
+        <!-- Milestones and Risks Section -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
+            <!-- Key Milestones -->
+            <div>
+                <h2 class="text-2xl font-bold text-gray-700 mb-4 border-b pb-2">Key Milestones</h2>
+                <div class="space-y-3">
+                    <div class="p-4 bg-white rounded-lg border-2 border-emerald-100 shadow-sm">
+                        <p class="text-lg font-semibold text-gray-900">Finalised Requirements sent to Suppliers</p>
+                        <p class="milestone-date">Target: 31st Oct 2025</p>
+                        <p class="text-sm text-gray-500">*Prerequisite for supplier engagement.*</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-lg border-2 border-emerald-100 shadow-sm">
+                        <p class="text-lg font-semibold text-gray-900">RFP Review Complete</p>
+                        <p class="milestone-date">Target: 5th Dec 2025</p>
+                        <p class="text-sm text-gray-500">*Go/No-Go for presentations.*</p>
+                    </div>
+                     <div class="p-4 bg-white rounded-lg border-2 border-emerald-100 shadow-sm">
+                        <p class="text-lg font-semibold text-gray-900">Supplier Presentations Start</p>
+                        <p class="milestone-date">Target: w/c 8th Dec 2025</p>
+                        <p class="text-sm text-gray-500">*Final assessment of candidates.*</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Risks (EF-5) -->
+            <div>
+                <h2 class="text-2xl font-bold text-gray-700 mb-4 border-b pb-2">Key Risks</h2>
+                <div class="space-y-3" id="risk-list">
+                    <!-- Risk: Cost - Unknown Funding (EF-17) -->
+                    <div class="p-4 rounded-lg risk-card shadow-sm">
+                        <p class="text-lg font-semibold">Cost - Unknown Funding</p>
+                        <p class="text-sm font-medium">Impact: Budget overrun.</p>
+                        <p class="text-xs">Mitigation: Confirm funding allocation and track resource cross-charges early.</p>
+                    </div>
+                    <!-- Risk: Number of Suppliers in RFP (EF-19) -->
+                    <div class="p-4 rounded-lg risk-card shadow-sm">
+                        <p class="text-lg font-semibold">Number of Suppliers in RFP</p>
+                        <p class="text-sm font-medium">Impact: Decision fatigue, scope creep.</p>
+                        <p class="text-xs">Mitigation: Finalise the decision on 3 vs. 5 suppliers before requirements are sent.</p>
+                    </div>
+                    <!-- Risk: Time to Market (EF-21) -->
+                    <div class="p-4 rounded-lg risk-card shadow-sm">
+                        <p class="text-lg font-semibold">Time to Market</p>
+                        <p class="text-sm font-medium">Impact: Delayed launch.</p>
+                        <p class="text-xs">Mitigation: Maintain strict adherence to decision deadlines.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LLM Assistant Section -->
+        <section class="mt-10 p-6 bg-indigo-50 rounded-xl shadow-lg border-2 border-indigo-200">
+            <h2 class="text-2xl font-bold text-indigo-700 mb-4 flex items-center">
+                <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l3-3 3 3v13M8 12h8"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 15h2"></path></svg>
+                Roadmap Assistant (Gemini AI)
+            </h2>
+            <div class="flex flex-col md:flex-row gap-4 mb-4">
+                <input type="text" id="ai-query" class="flex-grow p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500" placeholder="Ask about risks, next steps, or suggest a mitigation...">
+                <button onclick="askAI()" id="ai-button" class="bg-indigo-600 text-white font-semibold py-3 px-6 rounded-lg shadow-md hover:bg-indigo-700 transition duration-150 ease-in-out disabled:opacity-50">
+                    Get Insight
+                </button>
+            </div>
+            <div id="ai-response" class="mt-4 p-4 bg-white border border-indigo-300 rounded-lg min-h-[50px]">
+                <p class="text-gray-500">Your AI-generated response will appear here. Try asking: "What is the most immediate risk we face?"</p>
+            </div>
+            <div id="loading-indicator" class="hidden text-center mt-3 text-indigo-600 font-medium">
+                <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-indigo-600 inline-block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                Analyzing Roadmap...
+            </div>
+        </section>
+
+        <!-- Footer / Today's Date -->
+        <footer class="mt-8 text-right text-sm text-gray-500 border-t pt-4">
+            <p>Data Snapshot: 2nd Oct 2025</p>
+        </footer>
+    </div>
+
+    <script>
+        // --- Gemini API Configuration and Functions ---
+        const API_KEY = ""; // Placeholder for Canvas environment
+        const MODEL_NAME = "gemini-2.5-flash-preview-05-20";
+        const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL_NAME}:generateContent?key=${API_KEY}`;
+        
+        // Project Context (derived from the HTML content)
+        const PROJECT_CONTEXT = `
+            You are a Project Management Assistant for the 'Embedded Finance RFP Roadmap'. 
+            Your role is to analyze the provided project context and answer questions related to the project schedule, risks, and next steps in a concise, professional tone.
+
+            Project Duration: Q4 2025 (October - December) and early Q1 2026.
+            All dates are in DD/MM/YYYY format for internal reference.
+
+            PHASE DETAILS:
+            1. Detailed Requirements: Active. Ends 31/10 (31st Oct). Key tasks: Warm Up Calls (Due 10/10), Finalise and complete Requirements (13/10 - 17/10), Send for internal review (Due 20/10), Receive feedback (Due 23/10), Final version sent for formal approval (Due 28/10), Finalised Requirements sent to Suppliers (Milestone 31/10).
+            2. Suppliers Review Requirements: 04/11 - 28/11 (4th Nov - 28th Nov). To Do: Review Supplier feedback and questions and decide scoring criteria.
+            3. Internal Review of RFP responses: 01/12 - 05/12 (1st Dec - 5th Dec). To Do: Review RFP Submissions and prepare for Supplier Presentations.
+            4. Supplier Presentations: 08/12 - 19/12 (8th Dec - 19th Dec). To Do: Host presentations and compile feedback.
+            5. Supplier Scoring and Selection (Q1 2026): Target 10/01/2026 (10th Jan 2026). To Do: Review scoring and shortlist for Final Decision.
+
+            MILESTONES:
+            - Finalised Requirements sent to Suppliers: 31/10/2025 (31st Oct 2025).
+            - RFP Review Complete: 05/12/2025 (5th Dec 2025).
+            - Supplier Presentations Start: w/c 08/12/2025 (w/c 8th Dec 2025).
+            - Final Selection Decision: 10/01/2026 (10th Jan 2026).
+
+            RISKS:
+            - Cost - Unknown Funding: Impact: Budget overrun. Mitigation: Confirm funding allocation and track resource cross-charges early.
+            - Number of Suppliers in RFP: Impact: Decision fatigue. Mitigation: Finalise the decision on 3 vs. 5 suppliers before requirements are sent.
+            - Time to Market: Impact: Delayed launch. Mitigation: Maintain strict adherence to decision deadlines.
+        `;
+
+        /**
+         * Generic function to call the Gemini API with exponential backoff.
+         */
+        async function callGeminiAPI(prompt, systemPrompt, maxRetries = 5) {
+            const payload = {
+                contents: [{ parts: [{ text: prompt }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+
+            for (let attempt = 0; attempt < maxRetries; attempt++) {
+                try {
+                    const response = await fetch(API_URL, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (response.ok) {
+                        const result = await response.json();
+                        const text = result.candidates?.[0]?.content?.parts?.[0]?.text;
+                        return text || "Error: Received an unexpected response format from the AI.";
+                    } else if (response.status === 429 && attempt < maxRetries - 1) {
+                        // Rate limit error (429), implement exponential backoff
+                        const delay = Math.pow(2, attempt) * 1000 + Math.random() * 1000;
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        continue; // Retry
+                    } else {
+                        const errorText = await response.text();
+                        return `Error: API call failed with status ${response.status}. Details: ${errorText}`;
+                    }
+                } catch (error) {
+                    if (attempt < maxRetries - 1) {
+                        const delay = Math.pow(2, attempt) * 1000 + Math.random() * 1000;
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        continue; // Retry
+                    } else {
+                        return `Error: Network or processing failure after ${maxRetries} attempts. ${error.message}`;
+                    }
+                }
+            }
+            return "Error: Exceeded maximum number of retries.";
+        }
+
+        /**
+         * Main function to handle user query submission.
+         */
+        async function askAI() {
+            const queryInput = document.getElementById('ai-query');
+            const responseDiv = document.getElementById('ai-response');
+            const loadingIndicator = document.getElementById('loading-indicator');
+            const button = document.getElementById('ai-button');
+            const userQuery = queryInput.value.trim();
+
+            if (!userQuery) {
+                responseDiv.innerHTML = '<p class="text-red-500">Please enter a question or suggestion for the Roadmap Assistant.</p>';
+                return;
+            }
+
+            // UI state management
+            button.disabled = true;
+            loadingIndicator.classList.remove('hidden');
+            responseDiv.innerHTML = `<p class="text-gray-600 italic">Processing question: "${userQuery}"...</p>`;
+
+            const fullPrompt = `User Query: "${userQuery}".`;
+            
+            const resultText = await callGeminiAPI(fullPrompt, PROJECT_CONTEXT);
+            
+            // Revert UI state
+            button.disabled = false;
+            loadingIndicator.classList.add('hidden');
+            
+            // Display response
+            responseDiv.innerHTML = `<p class="font-bold text-indigo-800 mb-2">Assistant Response:</p><p class="text-gray-800 whitespace-pre-wrap">${resultText}</p>`;
+        }
+    </script>
+</body>
+</html>
